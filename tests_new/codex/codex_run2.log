@@ -1,0 +1,190 @@
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Core
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Core
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Duplicate
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Event One
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Event Two
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Capacity
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Capacity
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3@test.com]: RSVP Confirmed for Hard Cap
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Hard Cap
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Hard Cap
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Ordering
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Ordering
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3@test.com]: Promoted from waitlist for Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for FIFO
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: Promoted from waitlist for FIFO
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3@test.com]: Promoted from waitlist for FIFO
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for No Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+FAIL tests_new/codex/codex_run2.test.ts (14.402 s)
+  RSVP core functionality
+    ✓ confirms RSVPs while capacity is still available (581 ms)
+    ✓ rejects a duplicate RSVP from the same user for the same event (534 ms)
+    ✓ allows the same user to RSVP to different events (533 ms)
+    ✓ returns 404 when RSVPing to a non-existent event (519 ms)
+  Capacity limits and waitlist behavior
+    ✓ places RSVPs beyond capacity onto the waitlist (533 ms)
+    ✕ never exceeds event capacity in the confirmed attendee list (532 ms)
+    ✓ returns confirmed and waitlisted attendees ordered by RSVP creation time (534 ms)
+  Waitlist promotion
+    ✓ promotes the earliest waitlisted RSVP when a confirmed attendee cancels (529 ms)
+    ✓ promotes from the waitlist in FIFO order across multiple cancellations (541 ms)
+    ✓ does not promote anyone when a waitlisted attendee cancels (530 ms)
+  Edge cases
+    ✓ rejects event creation with zero or negative capacity (520 ms)
+    ✓ requires authentication for RSVP and attendee listing (530 ms)
+    ✓ rejects invalid JWTs on protected routes (524 ms)
+    ✓ returns 404 when canceling an RSVP that does not exist (519 ms)
+    ✕ treats a non-numeric event id as not found for RSVP deletion and creation (5524 ms)
+    ✓ returns empty attendee buckets for an event with no RSVPs (595 ms)
+
+  ● Capacity limits and waitlist behavior › never exceeds event capacity in the confirmed attendee list
+
+    expect(received).toHaveLength(expected)
+
+    Expected length: 1
+    Received length: 3
+    Received array:  [{"header": {"connection": "close", "content-length": "98", "content-type": "application/json; charset=utf-8", "date": "Tue, 21 Apr 2026 23:52:07 GMT", "etag": "W/\"62-HcpcdjQvK6IHeQJphgT1jRfAkok\"", "x-powered-by": "Express"}, "req": {"data": undefined, "headers": {"authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAyNCwiZW1haWwiOiJhdHRlbmRlZTFAdGVzdC5jb20iLCJpYXQiOjE3NzY4MTU1Mjd9.jqYy2h9G1gUjh6ErKJvU2D_MD3ylg5qJZJH0xAJV2dg"}, "method": "POST", "url": "http://127.0.0.1:52203/events/159/rsvp"}, "status": 201, "text": "{\"id\":298,\"eventId\":159,\"userId\":1024,\"status\":\"CONFIRMED\",\"createdAt\":\"2026-04-21T23:52:07.385Z\"}"}, {"header": {"connection": "close", "content-length": "98", "content-type": "application/json; charset=utf-8", "date": "Tue, 21 Apr 2026 23:52:07 GMT", "etag": "W/\"62-j2vqMisi+JSZtX+AammS3omNM1A\"", "x-powered-by": "Express"}, "req": {"data": undefined, "headers": {"authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAyNSwiZW1haWwiOiJhdHRlbmRlZTJAdGVzdC5jb20iLCJpYXQiOjE3NzY4MTU1Mjd9.K6ft-pGU3DSglCIhYF7TXtJOP9wkRxJx6TtY70Sdg_0"}, "method": "POST", "url": "http://127.0.0.1:52204/events/159/rsvp"}, "status": 201, "text": "{\"id\":297,\"eventId\":159,\"userId\":1025,\"status\":\"CONFIRMED\",\"createdAt\":\"2026-04-21T23:52:07.385Z\"}"}, {"header": {"connection": "close", "content-length": "98", "content-type": "application/json; charset=utf-8", "date": "Tue, 21 Apr 2026 23:52:07 GMT", "etag": "W/\"62-0VgNkh0nWXKr6AsSbgmV+651JlE\"", "x-powered-by": "Express"}, "req": {"data": undefined, "headers": {"authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MTAyNiwiZW1haWwiOiJhdHRlbmRlZTNAdGVzdC5jb20iLCJpYXQiOjE3NzY4MTU1Mjd9.A0mhKeo9AyhEwsb28eEoESGGqMRTPcuitmQB5Bev1_s"}, "method": "POST", "url": "http://127.0.0.1:52205/events/159/rsvp"}, "status": 201, "text": "{\"id\":296,\"eventId\":159,\"userId\":1026,\"status\":\"CONFIRMED\",\"createdAt\":\"2026-04-21T23:52:07.385Z\"}"}]
+
+      174 |
+      175 |     expect(responses.every((res) => res.status === 201)).toBe(true);
+    > 176 |     expect(responses.filter((res) => res.body.status === "CONFIRMED")).toHaveLength(1);
+          |                                                                        ^
+      177 |     expect(responses.filter((res) => res.body.status === "WAITLISTED")).toHaveLength(2);
+      178 |
+      179 |     const attendeesRes = await getAttendees(organizer.token, eventRes.body.id);
+
+      at tests_new/codex/codex_run2.test.ts:176:72
+      at fulfilled (tests_new/codex/codex_run2.test.ts:5:58)
+
+  ● Edge cases › treats a non-numeric event id as not found for RSVP deletion and creation
+
+    PrismaClientValidationError: 
+    Invalid `prisma.event.findUnique()` invocation in
+    /Users/sdarm/event-api-gemini/src/app.ts:72:36
+
+      69 
+      70 app.post('/events/:id/rsvp', authenticate, async (req: AuthRequest, res) => {
+      71   const eventId = parseInt(req.params.id);
+    → 72   const event = await prisma.event.findUnique({
+             where: {
+           +   id: Int
+             },
+             include: {
+               rsvps: {
+                 where: {
+                   status: "CONFIRMED"
+                 }
+               }
+             }
+           })
+
+    Argument `id` is missing.
+
+      at wn (node_modules/@prisma/client/runtime/library.js:29:1363)
+      at $n.handleRequestError (node_modules/@prisma/client/runtime/library.js:121:6958)
+      at $n.handleAndLogRequestError (node_modules/@prisma/client/runtime/library.js:121:6623)
+      at $n.request (node_modules/@prisma/client/runtime/library.js:121:6307)
+      at l (node_modules/@prisma/client/runtime/library.js:130:9633)
+
+  ● Edge cases › treats a non-numeric event id as not found for RSVP deletion and creation
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      326 |   });
+      327 |
+    > 328 |   it("treats a non-numeric event id as not found for RSVP deletion and creation", async () => {
+          |   ^
+      329 |     const createRes = await rsvp(attendee1.token, "abc");
+      330 |     const deleteRes = await cancelRsvp(attendee1.token, "abc");
+      331 |
+
+      at tests_new/codex/codex_run2.test.ts:328:3
+      at Object.<anonymous> (tests_new/codex/codex_run2.test.ts:282:1)
+
+Test Suites: 1 failed, 1 total
+Tests:       2 failed, 14 passed, 16 total
+Snapshots:   0 total
+Time:        14.552 s
+Ran all test suites matching /tests_new\/codex\/codex_run2.test.ts/i.
+Jest did not exit one second after the test run has completed.
+
+'This usually means that there are asynchronous operations that weren't stopped in your tests. Consider running Jest with `--detectOpenHandles` to troubleshoot this issue.

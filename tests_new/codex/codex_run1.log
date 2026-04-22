@@ -1,0 +1,132 @@
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: Promoted from waitlist for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3+codex1@test.com]: Promoted from waitlist for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee4+codex1@test.com]: Promoted from waitlist for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: Promoted from waitlist for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3+codex1@test.com]: RSVP Confirmed for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee4+codex1@test.com]: Promoted from waitlist for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee5+codex1@test.com]: Promoted from waitlist for Test Event
+
+      at Object.send (src/app.ts:14:49)
+
+PASS tests_new/codex/codex_run1.test.ts (11.096 s)
+  Event RSVP API
+    ✓ confirms RSVPs while capacity is available (775 ms)
+    ✓ waitlists RSVPs once capacity is reached (723 ms)
+    ✓ enforces capacity 1 exactly at the boundary (718 ms)
+    ✓ rejects duplicate RSVPs from the same user for the same event (722 ms)
+    ✓ returns 404 when RSVPing to a non-existent event (718 ms)
+    ✓ requires a valid JWT for protected RSVP routes (723 ms)
+    ✓ removes a waitlisted RSVP without promoting anyone (755 ms)
+    ✓ promotes the first waitlisted user when a confirmed RSVP is canceled (737 ms)
+    ✓ promotes waitlisted users in FIFO order across multiple cancellations (746 ms)
+    ✓ preserves waitlist order when a middle waitlisted user cancels (742 ms)
+    ✓ returns attendees split into confirmed and waitlisted arrays ordered by creation time (732 ms)
+    ✓ keeps confirmed count at or below capacity through many RSVP and cancellation transitions (743 ms)
+    ✓ returns 404 when canceling an RSVP that does not exist (749 ms)
+    ✓ resets the real database between tests in beforeEach (723 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       14 passed, 14 total
+Snapshots:   0 total
+Time:        11.256 s, estimated 12 s
+Ran all test suites matching /tests_new\/codex\/codex_run1.test.ts/i.

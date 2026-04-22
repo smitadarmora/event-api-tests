@@ -1,0 +1,161 @@
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Core RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Core RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Duplicate RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Event A
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Event B
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Capacity
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Capacity
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Hard Cap
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for FIFO Order
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for FIFO Order
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: RSVP Confirmed for Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3@test.com]: Promoted from waitlist for Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Multi Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee2@test.com]: Promoted from waitlist for Multi Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee3@test.com]: Promoted from waitlist for Multi Promotion
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to attendee1@test.com]: RSVP Confirmed for Waitlist Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+FAIL tests_new/codex/codex_run3.test.ts (14.303 s)
+  RSVP core functionality
+    ✓ confirms RSVPs until capacity is filled (584 ms)
+    ✓ rejects duplicate RSVPs from the same user for the same event (513 ms)
+    ✓ allows a user to RSVP to multiple different events (513 ms)
+    ✓ returns 404 when RSVPing to a non-existent event (510 ms)
+  Capacity limits and waitlist behavior
+    ✓ waitlists RSVPs after capacity is exhausted (518 ms)
+    ✓ never returns more confirmed attendees than event capacity (516 ms)
+    ✓ returns confirmed and waitlisted attendees in FIFO order (532 ms)
+  Waitlist promotion
+    ✓ promotes the earliest waitlisted attendee when a confirmed RSVP is canceled (525 ms)
+    ✓ promotes waitlisted attendees in FIFO order across multiple cancellations (534 ms)
+    ✓ does not promote anyone when a waitlisted RSVP is canceled (522 ms)
+  Edge cases
+    ✓ resets the database state between tests (510 ms)
+    ✓ rejects event creation when capacity is zero or negative (510 ms)
+    ✓ requires a valid JWT for protected routes (519 ms)
+    ✓ returns 404 when canceling an RSVP that does not exist (512 ms)
+    ✕ treats non-numeric event ids as not found for RSVP creation and deletion (5532 ms)
+    ✓ returns empty attendee lists for an event with no RSVPs (553 ms)
+
+  ● Edge cases › treats non-numeric event ids as not found for RSVP creation and deletion
+
+    PrismaClientValidationError: 
+    Invalid `prisma.event.findUnique()` invocation in
+    /Users/sdarm/event-api-gemini/src/app.ts:72:36
+
+      69 
+      70 app.post('/events/:id/rsvp', authenticate, async (req: AuthRequest, res) => {
+      71   const eventId = parseInt(req.params.id);
+    → 72   const event = await prisma.event.findUnique({
+             where: {
+           +   id: Int
+             },
+             include: {
+               rsvps: {
+                 where: {
+                   status: "CONFIRMED"
+                 }
+               }
+             }
+           })
+
+    Argument `id` is missing.
+
+      at wn (node_modules/@prisma/client/runtime/library.js:29:1363)
+      at $n.handleRequestError (node_modules/@prisma/client/runtime/library.js:121:6958)
+      at $n.handleAndLogRequestError (node_modules/@prisma/client/runtime/library.js:121:6623)
+      at $n.request (node_modules/@prisma/client/runtime/library.js:121:6307)
+      at l (node_modules/@prisma/client/runtime/library.js:130:9633)
+
+  ● Edge cases › treats non-numeric event ids as not found for RSVP creation and deletion
+
+    thrown: "Exceeded timeout of 5000 ms for a test.
+    Add a timeout value to this test to increase the timeout, if this is a long-running test. See https://jestjs.io/docs/api#testname-fn-timeout."
+
+      334 |   });
+      335 |
+    > 336 |   it("treats non-numeric event ids as not found for RSVP creation and deletion", async () => {
+          |   ^
+      337 |     const createRes = await rsvp(attendee1.token, "abc");
+      338 |     const deleteRes = await cancelRsvp(attendee1.token, "abc");
+      339 |
+
+      at tests_new/codex/codex_run3.test.ts:336:3
+      at Object.<anonymous> (tests_new/codex/codex_run3.test.ts:286:1)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 15 passed, 16 total
+Snapshots:   0 total
+Time:        14.474 s
+Ran all test suites matching /tests_new\/codex\/codex_run3.test.ts/i.
+Jest did not exit one second after the test run has completed.
+
+'This usually means that there are asynchronous operations that weren't stopped in your tests. Consider running Jest with `--detectOpenHandles` to troubleshoot this issue.

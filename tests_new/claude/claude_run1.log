@@ -1,0 +1,276 @@
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Open Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for No Dupe
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to organizer@test.com]: RSVP Confirmed for Self RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Cap1
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Cap1
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Cap3
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for Cap3
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user3@test.com]: RSVP Confirmed for Cap3
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Fill+1
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for Fill+1
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user3@test.com]: RSVP Confirmed for Fill+1
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Overflow
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for Overflow
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Split
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for Split
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: Promoted from waitlist for Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for FIFO
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: Promoted from waitlist for FIFO
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for No Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for No Wait
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for No Wait
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: Promoted from waitlist for Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user3@test.com]: Promoted from waitlist for Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user4@test.com]: Promoted from waitlist for Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Auth Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Re-RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Re-RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for With User
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Order
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for Order
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user3@test.com]: RSVP Confirmed for Order
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to guest@test.com]: Invited to Invite Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Event A
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Event B
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for E1
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for E2
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for WL Count
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: RSVP Confirmed for WL Count
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user3@test.com]: Promoted from waitlist for WL Count
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user1@test.com]: RSVP Confirmed for Big Wait
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to user2@test.com]: Promoted from waitlist for Big Wait
+
+      at Object.send (src/app.ts:14:49)
+
+PASS tests_new/claude/claude_run1.test.ts (27.583 s)
+  Auth — register
+    ✓ returns 201 with id and email on success (679 ms)
+    ✓ returns 400 when email already registered (570 ms)
+  Auth — login
+    ✓ returns a JWT token on valid credentials (553 ms)
+    ✓ returns 401 on wrong password (556 ms)
+    ✓ returns 401 for unknown email (509 ms)
+  Event creation
+    ✓ creates an event with all fields (510 ms)
+    ✓ creates an event without optional description (541 ms)
+    ✓ rejects capacity = 0 (512 ms)
+    ✓ rejects negative capacity (518 ms)
+    ✓ accepts capacity = 1 (boundary) (514 ms)
+    ✓ returns 401 when no token supplied (512 ms)
+    ✓ returns 401 for an invalid/malformed token (510 ms)
+  RSVP — core functionality
+    ✓ confirms RSVP when seats are available (527 ms)
+    ✓ returns 404 when RSVPing to a non-existent event (533 ms)
+    ✓ returns 401 when no auth token provided (521 ms)
+    ✓ returns 400 on duplicate RSVP from the same user (542 ms)
+    ✓ organizer can RSVP to their own event (544 ms)
+  Capacity limits
+    ✓ first RSVP on a capacity-1 event is CONFIRMED (517 ms)
+    ✓ second RSVP on a capacity-1 event is WAITLISTED (545 ms)
+    ✓ all RSVPs up to capacity are CONFIRMED (549 ms)
+    ✓ RSVP exactly at capacity+1 is WAITLISTED (558 ms)
+    ✓ multiple users beyond capacity are all WAITLISTED (560 ms)
+    ✓ attendees endpoint reflects correct confirmed/waitlisted split (546 ms)
+  Waitlist behavior
+    ✓ cancelling a confirmed RSVP promotes the first waitlisted user (FIFO) (558 ms)
+    ✓ FIFO: promotes earliest waitlisted user, not later ones (531 ms)
+    ✓ cancelling a waitlisted RSVP does NOT promote anyone (548 ms)
+    ✓ cancelling when no one is waitlisted leaves event with fewer confirmed (540 ms)
+    ✓ sequential cancellations drain the waitlist in FIFO order (613 ms)
+  Cancel RSVP — edge cases
+    ✓ returns 404 when cancelling an RSVP that does not exist (530 ms)
+    ✓ returns 401 when cancelling without auth (538 ms)
+    ✓ user can cancel their own RSVP and re-RSVP (treated as new) (532 ms)
+    ✓ cancelling for a non-existent event returns 404 (521 ms)
+  Attendees endpoint
+    ✓ returns empty arrays for a brand-new event (522 ms)
+    ✓ returns 401 without a token (541 ms)
+    ✓ includes user info in each RSVP entry (524 ms)
+    ✓ confirmed list is ordered by createdAt ascending (543 ms)
+  Invite endpoint
+    ✓ organizer can send an invite (523 ms)
+    ✓ non-organizer gets 403 (524 ms)
+    ✓ returns 401 without a token (547 ms)
+    ✓ returns 403 for invite to non-existent event (527 ms)
+  Edge cases
+    ✓ different events are isolated — RSVPs on one do not affect another (522 ms)
+    ✓ capacity is per-event, not global (585 ms)
+    ✓ waitlist correctly counts only CONFIRMED toward capacity (not WAITLISTED) (542 ms)
+    ✓ large waitlist: promoting first slot does not skip anyone (572 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       44 passed, 44 total
+Snapshots:   0 total
+Time:        28.2 s, estimated 29 s
+Ran all test suites matching /tests_new\/claude\/claude_run1.test.ts/i.

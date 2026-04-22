@@ -1,0 +1,521 @@
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Token Test
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Ownership Test
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to x@test.com]: Invited to Org Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to x@test.com]: Invited to U1 Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Cap-1 Strict
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Shape Check
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for WL Shape
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for UserId Match
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Re-RSVP Free
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Re-RSVP Free
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Promoted Then Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: Promoted from waitlist for Promoted Then Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Double Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Full Cycle
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Full Cycle
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Reorder
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Reorder
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for Reorder
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Reorder
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Cap5
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Cap5
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for Cap5
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: RSVP Confirmed for Cap5
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u5@r3.com]: RSVP Confirmed for Cap5
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Middle Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Middle Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for Middle Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: Promoted from waitlist for Middle Cancel
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Cap Guard
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Cap Guard
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: Promoted from waitlist for Cap Guard
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: Promoted from waitlist for Cap Guard
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for DB Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for DB Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for DB Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: Promoted from waitlist for DB Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Two Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Two Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: Promoted from waitlist for Two Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: Promoted from waitlist for Two Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Full Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: Promoted from waitlist for Full Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: Promoted from waitlist for Full Drain
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for WL Mid Remove
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: Promoted from waitlist for WL Mid Remove
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Total Count
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Total Count
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: Promoted from waitlist for Total Count
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Cap3 Fill
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Cap3 Fill
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for Cap3 Fill
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: Promoted from waitlist for Cap3 Fill
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u5@r3.com]: Promoted from waitlist for Cap3 Fill
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for No WL Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for No WL Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for No WL Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for DB Status After Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: Promoted from waitlist for DB Status After Promote
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Iso A
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for Iso B
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: Promoted from waitlist for Iso A
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Full Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Open Event
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Count A
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Count B
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Count B
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Drain A
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Drain B
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Status Strings
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Status Strings
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for WL Status
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for WL Order
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for User Privacy
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Non-Org View
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Non-Org View
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for All Gone
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for All Gone
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to a@test.com]: Invited to Multi-Invite
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to b@test.com]: Invited to Multi-Invite
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to c@test.com]: Invited to Multi-Invite
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Invite After RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: Invited to Invite After RSVP
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for WL Not Capacity
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for WL Not Capacity
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u1@r3.com]: RSVP Confirmed for Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u2@r3.com]: RSVP Confirmed for Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u3@r3.com]: RSVP Confirmed for Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+  console.log
+    [MOCK EMAIL to u4@r3.com]: Promoted from waitlist for Consistency
+
+      at Object.send (src/app.ts:14:49)
+
+FAIL tests_new/claude/claude_run3.test.ts (35.55 s)
+  Auth — token structure and reuse
+    ✓ token returned by login is a three-part dot-separated JWT (801 ms)
+    ✓ same user logging in twice gets two valid but distinct tokens (821 ms)
+    ✓ token from one user cannot be reused to act as another user (729 ms)
+    ✓ a completely empty Authorization header returns 401 (712 ms)
+  Event creation — novel scenarios
+    ✓ same organizer can create multiple independent events (715 ms)
+    ✓ two different users can each own their own event (891 ms)
+    ✓ event response body contains all expected fields (714 ms)
+    ✓ capacity exactly 1 allows exactly one CONFIRMED RSVP (720 ms)
+  RSVP — response shape
+    ✓ RSVP response includes id, eventId, userId, status, and createdAt (721 ms)
+    ✓ waitlisted RSVP response also includes all fields with status WAITLISTED (719 ms)
+    ✓ userId in RSVP response matches the authenticated user in DB (754 ms)
+  RSVP state machine — cancel and re-RSVP
+    ✓ user can cancel a CONFIRMED RSVP and re-RSVP when capacity is still free (726 ms)
+    ✓ user re-RSVPs after being promoted: since cap is taken they end up WAITLISTED (727 ms)
+    ✓ double-cancel of same RSVP returns 404 on second attempt (738 ms)
+    ✓ cancel → re-RSVP → cancel cycle: DB has zero RSVPs at end (735 ms)
+    ✓ three users RSVPs, middle cancels and re-RSVPs, ordering shifts to end (733 ms)
+  Capacity limits — boundary arithmetic
+    ✓ cap=5: RSVPs 1-5 are CONFIRMED, RSVPs 6+ are WAITLISTED (730 ms)
+    ✓ cap=3: cancel middle confirmed slot promotes first waitlisted user (749 ms)
+    ✓ CONFIRMED count never exceeds capacity across many RSVP/cancel cycles (763 ms)
+    ✓ DB confirmed count equals API confirmed count after mixed operations (756 ms)
+  Waitlist — complex multi-cancellation
+    ✓ two confirmed cancel in sequence: two waitlisted users promoted in FIFO order (739 ms)
+    ✓ cancelling all confirmed drains entire waitlist one by one (744 ms)
+    ✓ cancelling a waitlisted user in the middle of the waitlist preserves FIFO for remainder (735 ms)
+    ✓ total RSVP count (confirmed + waitlisted) equals DB count throughout operations (742 ms)
+  Waitlist FIFO — cap>1 event promotions
+    ✓ cap=3: after cancellations, remaining confirmed + promoted fills exactly to cap (743 ms)
+    ✓ no promotion occurs when cancelling one of multiple CONFIRMED with no waitlist (732 ms)
+    ✓ DB status fields are correct after a promotion: promoted record has status CONFIRMED (732 ms)
+  Multi-event isolation — complex
+    ✓ promotion on event A does not affect event B attendees (740 ms)
+    ✓ same user can simultaneously hold CONFIRMED on one event and WAITLISTED on another (726 ms)
+    ✓ cancelling RSVP from event A does not change total RSVP count on event B (743 ms)
+    ✓ two events each fully drained sequentially: both end with zero attendees (737 ms)
+  Attendees endpoint — shape and ordering
+    ✓ each RSVP entry in confirmed has correct status string (776 ms)
+    ✓ each RSVP entry in waitlisted has correct status string (737 ms)
+    ✓ waitlisted list preserves insertion (FIFO) order (793 ms)
+    ✕ user sub-object in attendees includes email but not password (744 ms)
+    ✓ non-organizer with a valid token can view attendees (748 ms)
+    ✓ attendees list after all cancellations has empty confirmed and waitlisted (771 ms)
+  Invite endpoint — additional scenarios
+    ✓ organizer can send multiple invites in sequence to different addresses (759 ms)
+    ✓ organizer of event B cannot invite to event A (758 ms)
+    ✓ 401 when Authorization header is malformed on invite (765 ms)
+    ✓ organizer can send invite to an email that already RSVPed (754 ms)
+  Edge cases — miscellaneous
+    ✓ RSVP to non-existent event returns 404 with error body (748 ms)
+    ✓ cancel RSVP to non-existent event returns 404 (748 ms)
+    ✓ creating event with capacity=-100 returns 400 (751 ms)
+    ✓ waitlisted RSVPs are not counted toward capacity when checking for new RSVP (774 ms)
+    ✓ DB and API are consistent: total RSVPs = confirmed + waitlisted at all times (755 ms)
+
+  ● Attendees endpoint — shape and ordering › user sub-object in attendees includes email but not password
+
+    expect(received).toBeUndefined()
+
+    Received: "$2a$10$IxXYrYVbRBOZBeCQvGbWAe84BdSR.2GNPRhdDXwrD2CuMdF5z4TGu"
+
+      679 |     const user = res.body.confirmed[0].user;
+      680 |     expect(user.email).toBeDefined();
+    > 681 |     expect(user.password).toBeUndefined();
+          |                           ^
+      682 |   });
+      683 |
+      684 |   it('non-organizer with a valid token can view attendees', async () => {
+
+      at tests_new/claude/claude_run3.test.ts:681:27
+      at fulfilled (tests_new/claude/claude_run3.test.ts:5:58)
+
+Test Suites: 1 failed, 1 total
+Tests:       1 failed, 45 passed, 46 total
+Snapshots:   0 total
+Time:        35.709 s
+Ran all test suites matching /tests_new\/claude\/claude_run3.test.ts/i.
